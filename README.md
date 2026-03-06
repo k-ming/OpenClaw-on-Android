@@ -1,6 +1,3 @@
-# OpenClaw-on-Android
-install OpenClaw on Android devices wittout root
-
 # Termux + proot-distro + Ubuntu 部署 OpenClaw 指南
 
 > 在 Android 手机上通过 Termux + proot-distro 部署 OpenClaw，配置 qwen3-omni-flash 模型，并通过 Telegram Bot 实现 AI 对话交互。
